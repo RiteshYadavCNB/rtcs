@@ -1,0 +1,29 @@
+{
+  "name": "@rtcs/comment-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./packages/comment-sdk/dist/index.js",
+  "types": "./packages/comment-sdk/dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./packages/comment-sdk/dist/index.d.ts",
+      "import": "./packages/comment-sdk/dist/index.js"
+    }
+  },
+  "files": [
+    "packages/comment-sdk/dist",
+    "COMMENT_INTEGRATION.md"
+  ],
+  "scripts": {
+    "build": "tsc -p packages/comment-sdk/tsconfig.json",
+    "typecheck": "tsc -p packages/comment-sdk/tsconfig.json --noEmit",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.8.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
